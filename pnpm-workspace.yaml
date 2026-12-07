@@ -8,7 +8,7 @@ minimumReleaseAge: 10080
 catalog:
   vite: npm:@voidzero-dev/vite-plus-core@0.3.3
   vitest: 4.1.11
-  vite-plus: 0.3.3
+  vite-plus: 1.5.1
   "@vitest/coverage-v8": 4.1.11
 overrides:
   vite@*: "catalog:"
