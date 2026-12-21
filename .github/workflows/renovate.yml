@@ -61,7 +61,7 @@ jobs:
         run: echo "RENOVATE_TOKEN is not set, so Renovate runs elsewhere, or not at all, for this repository."
       # Renovate clones the repository itself, so there is no checkout.
       - if: env.HAS_TOKEN == 'true'
-        uses: renovatebot/github-action@0f8f1d776438c9c3eac685549bef128e74fc332d # v48.0.2
+        uses: renovatebot/github-action@cd01a7e29b5091242878d716318b19d554f7ee30 # v48.0.3
         with:
           # The owner's fine-grained token, for this repository alone: contents,
           # workflows, pull requests and issues read and write; commit statuses
@@ -74,7 +74,7 @@ jobs:
           # The Renovate release the action runs, pinned rather than the action's
           # default (a major tag, so whatever release is newest on the day).
           # Renovate moves it itself, in the workflow actions group.
-          renovate-version: 45.32.5
+          renovate-version: 45.44.5
         env:
           # This repository alone; autodiscover stays off (its default).
           RENOVATE_REPOSITORIES: ${{ github.repository }}
